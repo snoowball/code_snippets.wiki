@@ -3,7 +3,7 @@ Welcome to the code_snippets wiki!
 ---
 
 # Layout
-The code snippets would be divided by languages, e.g., C++, Java, Python, etc. Some sample snippets could be:
+The code snippets would be divided by languages or tools, e.g., `C++`, `Java`, `Python`, `Vim`, etc. Some sample snippets could be:
 
     // Compact representation of Date using big field.
     struct DateByBitField {
@@ -14,5 +14,4 @@ The code snippets would be divided by languages, e.g., C++, Java, Python, etc. S
     };
 
 # Usage
-> Copy and Paste  
-> Copy and Paste
+Copy and Paste  

@@ -1,7 +1,5 @@
 Welcome to the code_snippets wiki!
 
----
-
 # Layout
 The code snippets would be divided by languages or tools, e.g., `C++`, `Java`, `Python`, `Vim`, etc. Some sample snippets could be:
 

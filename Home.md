@@ -1,4 +1,4 @@
-Welcome to the code_snippets wiki!
+Welcome to the code_snippets by @snoowball, this mainly serve as the note, playground and til of @snoowball.
 
 # Layout
 The code snippets would be divided by languages or tools, e.g., `C++`, `Java`, `Python`, `Vim`, etc. Some sample snippets could be:

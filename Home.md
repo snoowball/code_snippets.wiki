@@ -14,5 +14,5 @@ The code snippets would be divided by languages, e.g., C++, Java, Python, etc. S
     };
 
 # Usage
-> Copy and Paste
+> Copy and Paste  
 > Copy and Paste
